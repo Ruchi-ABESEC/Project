@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ehGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#ehGrad)" />
+  <rect x="14" y="18" width="36" height="30" rx="6" fill="#ffffff" />
+  <rect x="14" y="18" width="36" height="10" rx="6" fill="#c7d2fe" />
+  <rect x="22" y="12" width="4" height="10" rx="2" fill="#f59e0b" />
+  <rect x="38" y="12" width="4" height="10" rx="2" fill="#f59e0b" />
+  <path d="M25 38l5 5 10-11" stroke="#4f46e5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
